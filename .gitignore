@@ -1,0 +1,8 @@
+*.ghost
+*.image
+*iomem
+*.log
+*.lock
+.gns3/
+project-files/dynamips/
+project-files/qemu/
